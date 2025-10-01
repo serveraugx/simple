@@ -1,0 +1,131 @@
+<div class="min-h-screen bg-white">
+  <!-- HEADER -->
+  <header class="w-full bg-gradient-to-r from-blue-900 via-blue-800 to-blue-900 shadow-2xl relative overflow-hidden">
+    <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2Zy...')] opacity-20"></div>
+    <div class="container mx-auto px-6 py-12 relative z-10">
+      <div class="flex flex-col items-center text-center">
+        <div class="bg-white/20 p-4 rounded-2xl backdrop-blur-sm mb-6 shadow-xl">
+          <lucide-icon name="GraduationCap" class="w-12 h-12 text-white"></lucide-icon>
+        </div>
+        <h1 class="text-4xl md:text-6xl font-bold text-white mb-4 tracking-tight">
+          SCCOPET Short Courses
+        </h1>
+        <p class="text-blue-100 text-lg md:text-xl max-w-2xl">
+          Professional Development in Healthcare Excellence
+        </p>
+      </div>
+    </div>
+    <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-white to-transparent"></div>
+  </header>
+
+  <!-- FEATURES -->
+  <section class="py-20 bg-gradient-to-b from-white to-slate-50">
+    <div class="container mx-auto px-6">
+      <div class="max-w-5xl mx-auto text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-6">
+          Transform Your Tech Skills
+        </h2>
+        <p class="text-slate-600 text-lg md:text-xl leading-relaxed max-w-3xl mx-auto">
+          SCCOPET offers a range of short professional courses aimed at building practical skills in technology .
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+        <div *ngFor="let feature of features" class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+          <div class="bg-blue-100 p-4 rounded-full mb-4">
+            <lucide-icon [name]="feature.icon" class="w-8 h-8 text-blue-700"></lucide-icon>
+          </div>
+          <p class="text-slate-800 font-semibold">{{ feature.text }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section class="py-20 bg-gradient-to-b from-slate-50 to-white">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4 relative inline-block">
+          Self-passed Courses
+          <div class="absolute -bottom-3 left-0 right-0 h-1 bg-gradient-to-r from-blue-500 via-blue-600 to-blue-500 rounded-full"></div>
+        </h2>
+        <p class="text-slate-600 mt-8 text-lg">
+          Choose from our comprehensive range of professional courses
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-7xl mx-auto">
+        <div *ngFor="let course of courses" class="group bg-white rounded-3xl shadow-xl overflow-hidden transform transition-all duration-500 hover:scale-105 hover:shadow-2xl border border-slate-100">
+          <div class="relative overflow-hidden h-64">
+            <img [src]="course.image" [alt]="course.title" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 bg-white/95 backdrop-blur-sm p-3 rounded-xl shadow-lg">
+              <lucide-icon [name]="course.icon" class="w-6 h-6 text-blue-700"></lucide-icon>
+            </div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-bold text-slate-900 mb-3 group-hover:text-blue-700 transition-colors duration-300">
+              {{ course.title }}
+            </h3>
+            <p class="text-slate-600 leading-relaxed mb-6">
+              {{ course.description }}
+            </p>
+            <button class="flex items-center gap-2 text-blue-700 font-semibold group-hover:gap-3 transition-all duration-300">
+              Learn More
+              <lucide-icon name="ArrowRight" class="w-5 h-5"></lucide-icon>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 bg-gradient-to-br from-blue-900 to-blue-800 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2Zy...')] opacity-10"></div>
+    <div class="container mx-auto px-6 text-center relative z-10">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
+        Ready to Start Your Journey?
+      </h2>
+      <p class="text-blue-100 text-lg mb-10 max-w-2xl mx-auto">
+        Join thousands of healthcare professionals who have advanced their careers with SCCOPET courses.
+      </p>
+      <button class="bg-white text-blue-900 px-10 py-4 rounded-full font-bold text-lg shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300">
+        Explore All Courses
+      </button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="w-full bg-gradient-to-b from-slate-900 to-slate-950 text-white py-16 shadow-2xl">
+    <div class="container mx-auto px-6 text-center">
+      <div class="flex justify-center mb-6">
+        <div class="bg-white/10 p-3 rounded-xl backdrop-blur-sm">
+          <lucide-icon name="GraduationCap" class="w-10 h-10 text-white"></lucide-icon>
+        </div>
+      </div>
+      <h3 class="text-2xl font-bold mb-4">SCCOPET</h3>
+      <p class="text-slate-300 text-sm font-medium mb-8">
+        Powered by SCCOPET | Partner Logos Here
+      </p>
+
+      <div class="flex justify-center items-center gap-10 flex-wrap mb-12">
+        <div class="w-40 h-24 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center border border-white/20 transition-all duration-300 hover:bg-white/20 hover:scale-105 cursor-pointer">
+          <span class="text-slate-300 text-xs font-semibold">Partner Logo 1</span>
+        </div>
+        <div class="w-40 h-24 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center border border-white/20 transition-all duration-300 hover:bg-white/20 hover:scale-105 cursor-pointer">
+          <span class="text-slate-300 text-xs font-semibold">Partner Logo 2</span>
+        </div>
+        <div class="w-40 h-24 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center border border-white/20 transition-all duration-300 hover:bg-white/20 hover:scale-105 cursor-pointer">
+          <span class="text-slate-300 text-xs font-semibold">Partner Logo 3</span>
+        </div>
+      </div>
+
+      <div class="border-t border-white/10 pt-8 text-center">
+        <p class="text-slate-400 text-sm">
+          © 2025 SCCOPET. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+</div>
